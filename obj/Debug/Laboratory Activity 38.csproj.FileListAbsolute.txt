@@ -1,0 +1,7 @@
+C:\Users\alyssa\source\repos\Laboratory Activity 38\bin\Debug\Laboratory Activity 38.exe.config
+C:\Users\alyssa\source\repos\Laboratory Activity 38\bin\Debug\Laboratory Activity 38.exe
+C:\Users\alyssa\source\repos\Laboratory Activity 38\bin\Debug\Laboratory Activity 38.pdb
+C:\Users\alyssa\source\repos\Laboratory Activity 38\obj\Debug\Laboratory Activity 38.csproj.AssemblyReference.cache
+C:\Users\alyssa\source\repos\Laboratory Activity 38\obj\Debug\Laboratory Activity 38.csproj.CoreCompileInputs.cache
+C:\Users\alyssa\source\repos\Laboratory Activity 38\obj\Debug\Laboratory Activity 38.exe
+C:\Users\alyssa\source\repos\Laboratory Activity 38\obj\Debug\Laboratory Activity 38.pdb
